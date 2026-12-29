@@ -38,12 +38,12 @@ numerical outputs. SI internally; conversion boundaries explicitly named.
 - Carrier populations source and tests: VERIFIED, PUBLISHED
 - Optical gain: VERIFIED and PUBLISHED; four additional tests passed. See GAIN.md.
 - Cavity and threshold: VERIFIED and PUBLISHED; three tests passed including independent round trip and Rana benchmark. See DEVICE.md.
-- Static and transient dynamics: VERIFIED locally, 2 tests passed; see DYNAMICS.md.
-- Reproducible studies/figures/documentation: NOT STARTED
-- Adversarial audit, package, CI, release: NOT STARTED
+- Static and transient dynamics: VERIFIED and PUBLISHED, 2 tests passed; see DYNAMICS.md.
+- Reproducible studies/figures/documentation: VERIFIED locally. Identical PNG and JSON on repeat.
+- Package and scientific audit VERIFIED locally; CI and release pending.
 
 ## Scientific validation and test status
-11 tests pass (1 October 2026, 0.37 s). Ruff passes. Six confinement tests plus
+20 passed, 0 failed or skipped on Python 3.12 from wheel. Ruff clean. Original 11 tests passed (1 October 2026, 0.37 s). Ruff passes. Six confinement tests plus
 five population tests: independent radial k-space integration, Boltzmann/degenerate
 limits, single/multiple-subband inversion, neutrality conventions and invalid inputs.
 Required checks: finite-well roots vs independent finite differences, infinite-well
@@ -58,10 +58,10 @@ prescribed junction temperature; no self-heating prediction. No experimental
 validation claimed. AI-assisted development and execution of validation.
 
 ## Next action
-Verify dynamics publication then reproduce studies and figures.
+Check CI and publish release.
 
 ## Latest verified GitHub checkpoint
-02808dce22e6ba78e4b9b8974653996a88c234d3 (before this record update)
+24044dcc2f87a52a319f618e42bad916dd942f5d (before this record update)
 
 ## Resolved validation findings
 The independent finite-difference benchmark initially used the wrong average at
