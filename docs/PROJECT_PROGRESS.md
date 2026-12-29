@@ -37,7 +37,8 @@ numerical outputs. SI internally; conversion boundaries explicitly named.
 - Material and quantum-well source, tests and documentation: VERIFIED, PUBLISHED
 - Carrier populations source and tests: VERIFIED, PUBLISHED
 - Optical gain: VERIFIED and PUBLISHED; four additional tests passed. See GAIN.md.
-- Cavity, threshold and dynamics: NOT STARTED
+- Cavity and threshold: VERIFIED locally; three tests passed including independent round trip and Rana benchmark. See DEVICE.md.
+- Dynamics: NOT STARTED
 - Reproducible studies/figures/documentation: NOT STARTED
 - Adversarial audit, package, CI, release: NOT STARTED
 
@@ -57,10 +58,10 @@ prescribed junction temperature; no self-heating prediction. No experimental
 validation claimed. AI-assisted development and execution of validation.
 
 ## Next action
-Implement cavity threshold.
+Verify cavity publication then solve carrier–photon equations.
 
 ## Latest verified GitHub checkpoint
-5c7a4ead40f7f861ac32c9708b335c906954b705 (before this record update)
+11fbea1655635da74662660596facb540b2444a5 (before this record update)
 
 ## Resolved validation findings
 The independent finite-difference benchmark initially used the wrong average at
