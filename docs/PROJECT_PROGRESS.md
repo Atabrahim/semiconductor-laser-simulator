@@ -39,14 +39,14 @@ numerical outputs. SI internally; conversion boundaries explicitly named.
 - Optical gain: VERIFIED and PUBLISHED; four additional tests passed. See GAIN.md.
 - Cavity and threshold: VERIFIED and PUBLISHED; three tests passed including independent round trip and Rana benchmark. See DEVICE.md.
 - Static and transient dynamics: VERIFIED and PUBLISHED, 2 tests passed; see DYNAMICS.md.
-- Reproducible studies/figures/documentation: VERIFIED locally. Identical PNG and JSON on repeat.
-- Package and scientific audit VERIFIED locally; CI and release pending.
+- Reproducible studies/figures/documentation: VERIFIED and PUBLISHED. Identical PNG and JSON on repeat.
+- V1 implementation COMPLETE. Package and audit VERIFIED. CI run 52531192565 passed 3.11/3.12/3.13. Release target v0.1.0.
 
 ## Scientific validation and test status
 20 passed, 0 failed or skipped on Python 3.12 from wheel. Ruff clean. Original 11 tests passed (1 October 2026, 0.37 s). Ruff passes. Six confinement tests plus
 five population tests: independent radial k-space integration, Boltzmann/degenerate
 limits, single/multiple-subband inversion, neutrality conventions and invalid inputs.
-Required checks: finite-well roots vs independent finite differences, infinite-well
+Checks performed: finite-well roots vs independent finite differences, infinite-well
 limit, carrier-population integrals, gain sign/transparency, cavity round trip,
 steady-state balance vs integration, independent integrators/tolerance refinement,
 photon-number/active-volume consistency and convergence of reported outputs.
@@ -58,10 +58,10 @@ prescribed junction temperature; no self-heating prediction. No experimental
 validation claimed. AI-assisted development and execution of validation.
 
 ## Next action
-Check CI and publish release.
+Release v0.1.0 after CI on this documentation commit. Verify tag, release and assets on GitHub before retrying any publication. The release page is authoritative for publication.
 
 ## Latest verified GitHub checkpoint
-24044dcc2f87a52a319f618e42bad916dd942f5d (before this record update)
+37835e31d264376d9acbdf3e6f1f81d9624fbc67 (before this record update)
 
 ## Resolved validation findings
 The independent finite-difference benchmark initially used the wrong average at
